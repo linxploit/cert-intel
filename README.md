@@ -46,7 +46,7 @@
 **Requirements:** Python 3.10 or higher.
 
 ```bash
-git clone https://github.com/yourorg/cert-intel.git
+git clone https://github.com/linxploit/cert-intel.git
 cd cert-intel
 pip install -r requirements.txt
 ```
