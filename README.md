@@ -200,5 +200,5 @@ MIT — see [LICENSE](LICENSE).
 
 ## Author
 
-Built with precision by Hamid | Mindless · [Linxploit.xyz](https://linxploit.xyz/)  
+Built with precision by Hamid | Mindless · [Linxploit](https://linxploit.com/)  
 For authorized security research only.
